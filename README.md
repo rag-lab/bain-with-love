@@ -73,6 +73,6 @@ Expected strict response output:
 ```json
 {
   "verdict": "unknown",
-  "evidence": "The provided documents contain zero information regarding planetary shapes or the Earth."
+  "evidence": ""
 }
 ```
