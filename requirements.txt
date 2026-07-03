@@ -1,0 +1,5 @@
+arxiv
+chromadb 
+openai
+python-dotenv
+chromadb
